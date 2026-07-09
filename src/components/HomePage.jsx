@@ -19,7 +19,7 @@ const HomePage = () => {
             <div className="container">
                 {/* Historia */}
                 <div className="history-section-full">
-                    <h2>Historia</h2>
+                    <h2>Historia PRUEBA</h2>
                     <p><strong>Fundado el 07 de febrero de 1981</strong>, en el local de la Escuela Vicente Acosta; se utilizó una sala de clases para el funcionamiento de una sección del 1º año de bachillerato con 44 alumnos.</p>
                     <p>El Profesor José Jerónimo Yánez (Director), profesor Rubén Alirio Gomero Canjura, Señora María Ramos (Secretaria), Señor Angelino Herrera Salazar (Ordenanza) fueron quienes hicieron funcionar al INA durante el primer año.</p>
                     <p>Inicialmente se atendía solo el Bachillerato General y fue en <strong>1984</strong> que se ubicó donde se encuentra actualmente.</p>
